@@ -1,0 +1,29 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    const int SIZE = 10;
+    int numbers[SIZE];
+    int sum = 0;
+
+    cout << "Enter 10 numbers:\n";
+    for (int i = 0; i < SIZE; i++) {
+        cin >> numbers[i];
+        sum += numbers[i];
+    }
+
+    double average = sum / (double)SIZE;
+
+    cout << "\nSum = " << sum << endl;
+    cout << "Average = " << average << endl;
+
+    cout << "Numbers greater than average: ";
+    for (int i = 0; i < SIZE; i++) {
+        if (numbers[i] > average) {
+            cout << numbers[i] << " ";
+        }
+    }
+    cout << endl;
+
+    return 0;
+}
